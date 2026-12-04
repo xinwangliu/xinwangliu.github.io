@@ -6,6 +6,9 @@ layout: default
 
 <ul>
 
+
+<p style="margin-top: 6px;"><li>[<font color="red">December 1, 2026</font>] <b>Six papers</b> have been accepted by <font color="green">AAAI 2027</font>.</li></p>
+
 <p style="margin-top: 6px;"><li>[<font color="red">November 21, 2026</font>] "<b> Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning</b>" has been accepted by <font color="green">IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)</font>.</li></p>
 
 <p style="margin-top: 6px;"><li>[<font color="red">November 21, 2026</font>] "<b> UCVCIM2: Unsupervised Cross-View Contribution Imbalance Modeling and Mitigation for Deep Multi-view Clustering</b>" has been accepted by <font color="green">IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)</font>.</li></p>
