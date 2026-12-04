@@ -10,7 +10,7 @@
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI]</b></font> Yuxin Huang, Suyuan Liu, Ke Liang, Junpu Zhang, Huimin Ma, Qi Liu, Xiangjun Dong, <b>Xinwang Liu</b>: <i><u>Sparse Shift-Aware Cross-View Inheritance for Incremental Multi-View Clustering</u></i>. <font color="green">AAAI 2027</font>. (CCF Rank A)</li></p>
 
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI]</b></font> Zhang Bowen, Taichun Zhou, Zhibin Dong, Yangfan Du, Xueqiong Li, Miaomiao Li, En Zhu, <b>Xinwang Liu</b>: <i><u>Reliable Consensus Representation-Guided Cross-View Geometric Alignment for Multi-View Clustering</u></i>. <font color="green">AAAI 2027</font>. (CCF Rank A)</li></p>
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI]</b></font> Bowen Zhang, Taichun Zhou, Zhibin Dong, Yangfan Du, Xueqiong Li, Miaomiao Li, En Zhu, <b>Xinwang Liu</b>: <i><u>Reliable Consensus Representation-Guided Cross-View Geometric Alignment for Multi-View Clustering</u></i>. <font color="green">AAAI 2027</font>. (CCF Rank A)</li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI]</b></font> Mengran Yang, Taichun Zhou, Zhibin Dong, Baili Xiao, Renxiang Guan, Siwei Wang, Chang Tang, En Zhu, Xueqiong Li, <b>Xinwang Liu</b>: <i><u>Asymmetric Disentangled Self-Adaptive Mixture-of-Experts for Multi-View Clustering via Cross-View Interaction Attention</u></i>. <font color="green">AAAI 2027</font>. (CCF Rank A)</li></p>
 
