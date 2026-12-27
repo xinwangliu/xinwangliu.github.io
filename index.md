@@ -7,7 +7,7 @@ layout: default
 <ul>
 
 
-
+<p style="margin-top: 6px;"><li>[<font color="red">December 17, 2026</font>] <b>Two papers</b> have been accepted by <font color="green">The Fifteenth International Conference on Learning Representations (ICLR) 2027</font>.</li></p>
 
 <p style="margin-top: 6px;"><li>[<font color="red">December 1, 2026</font>] <b>Six papers</b> have been accepted by <font color="green">AAAI Conference on Artificial Intelligence (AAAI) 2027</font>.</li></p>
 
