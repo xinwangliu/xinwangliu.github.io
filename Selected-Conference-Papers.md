@@ -4,9 +4,9 @@
 ## 2027
 <ol>
 
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR]</b></font> Xinhang Wan, Jiyuan Liu, <b>Xinwang Liu</b>, Ke Liang, LaiLong Luo, Yun Zhou, En Zhu: <i><u>Known-Novel Relation Learning for Multi-view Novel Class Discovery</u></i>. <font color="green">ICLR 2027</font>.</li></p>
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR]</b></font> Xinhang Wan, Jiyuan Liu, <b>Xinwang Liu</b>, Ke Liang, LaiLong Luo, Yun Zhou, En Zhu: <i><u>Known-Novel Relation Learning for Multi-view Novel Class Discovery</u></i>. <font color="green">ICLR 2027</font>. (CCF Rank A)</li></p>
 
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR]</b></font> Hao Tan, Suyuan Liu, Jiyuan Liu, Weixuan Liang, Qi Liu, <b>Xinwang Liu</b>: <i><u>Efficient and Effective Multiple Kernel Clustering via Randomized Kernel Compression</u></i>. <font color="green">ICLR 2027</font>.</li></p>
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR]</b></font> Hao Tan, Suyuan Liu, Jiyuan Liu, Weixuan Liang, Qi Liu, <b>Xinwang Liu</b>: <i><u>Efficient and Effective Multiple Kernel Clustering via Randomized Kernel Compression</u></i>. <font color="green">ICLR 2027</font>. (CCF Rank A)</li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI]</b></font> Zhixiang Wang, Weixuan Liang, Yi Zhang, Jiyuan Liu, En Zhu, <b>Xinwang Liu</b>, Miaomiao Li: <i><u>CVCAL: Cross-View Comparable Assignment Learning for Multi-View Clustering</u></i>. <font color="green">AAAI 2027</font>. (CCF Rank A)</li></p>
 
