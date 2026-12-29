@@ -4,7 +4,7 @@
 
 <ol>
 
-
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TIFS]</b></font> Yixuan Wang, Guang Yu, Fang Liu, Siqi Wang, Xiang Wang, <b>Xinwang Liu</b>: <i><u>Anomaly Detection in Unlabeled Surveillance Videos via Context-Conditioned Multi-Level Normality Distillation</u></i>. <font color="green">IEEE Transactions on Information Forensics and Security (<b>TIFS</b>)</font>. (CCF Rank A) (Accepted in December 2026) </li></p>
 
  <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TMM]</b></font> Miaomiao Li, Yi Zhang, Siwei Wang, Jiyuan Liu, Ke Liang, En Zhu, <b>Xinwang Liu</b>: <i><u>Simple yet Efficient Tensor-based Multiple Kernel K-Means Clustering</u></i>. <font color="green">IEEE Transactions on Multimedia (<b>TMM</b>)</font>. (CCF Rank A) (Accepted in December 2026) </li></p>
 
