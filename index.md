@@ -6,6 +6,8 @@ layout: default
 
 <ul>
 
+<p style="margin-top: 6px;"><li>[<font color="red">December 28, 2026</font>] "<b>Simple yet Efficient Tensor-based Multiple Kernel K-Means Clustering</b>" has been accepted by <font color="green">IEEE Transactions on Multimedia (IEEE TMM)</font>.</li></p>
+
 
 <p style="margin-top: 6px;"><li>[<font color="red">December 17, 2026</font>] <b>Two papers</b> have been accepted by <font color="green">The Fifteenth International Conference on Learning Representations (ICLR) 2027</font>.</li></p>
 
