@@ -7,9 +7,11 @@ layout: default
 <ul>
 
 
- 
+ <p style="margin-top: 6px;"><li>[<font color="red">December 28, 2026</font>] "<b>Anomaly Detection in Unlabeled Surveillance Videos via Context-Conditioned Multi-Level Normality Distillation</b>" has been accepted by <font color="green">IEEE Transactions on Information Forensics and Security (IEEE TIFS)</font>.</li></p>
 
 <p style="margin-top: 6px;"><li>[<font color="red">December 28, 2026</font>] "<b>Simple yet Efficient Tensor-based Multiple Kernel K-Means Clustering</b>" has been accepted by <font color="green">IEEE Transactions on Multimedia (IEEE TMM)</font>.</li></p>
+
+
 
 <p style="margin-top: 6px;"><li>[<font color="red">December 27, 2026</font>] "<b>Beyond Leading Eigenvalues: Discriminative Volume-Gap Learning for Scalable Multi-View Clustering</b>" has been accepted by <font color="green">IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)</font>.</li></p>
 
